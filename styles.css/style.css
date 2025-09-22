@@ -72,7 +72,7 @@ body{
 }
 
 .presentacion_contenido_titulo{
-    width: 593px;
+    width: auto;
     /*height: 388px;*/
     font-size: 2.25rem;
     font-weight: 400;
@@ -141,7 +141,7 @@ body{
     
 }
 
-@media(max-width: 1200px){
+@media(max-width: 1000px){
     .header{
         padding: 10%;
         
